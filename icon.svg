@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Daily life log">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8fd3ff"/>
+      <stop offset="1" stop-color="#3f7fd6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bg)"/>
+  <path d="M18 14h20l8 8v28a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4V18a4 4 0 0 1 4-4z" fill="#fdfefe"/>
+  <path d="M38 14l8 8h-8z" fill="#cfe6ff"/>
+  <rect x="20" y="28" width="24" height="3.4" rx="1.7" fill="#7fb4ec"/>
+  <rect x="20" y="36" width="24" height="3.4" rx="1.7" fill="#a9cdf3"/>
+  <rect x="20" y="44" width="15" height="3.4" rx="1.7" fill="#a9cdf3"/>
+  <circle cx="47" cy="47" r="10" fill="#ffd36e" stroke="#fff" stroke-width="2.6"/>
+  <path d="M42.5 47.4l3 3 6-6.4" fill="none" stroke="#7a5a12" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

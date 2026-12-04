@@ -1,0 +1,13 @@
+# dsh-daily-life 的挂载点。config 原样传给 index.js 的 apply(ctx, config)。
+# 默认目录是当前工作区里的「每日生活」，第一次记的时候自动创建；
+# 想换地方可以在「设置 → 每日生活」里改，或者用 life_settings（记在 ~/.dsh/daily-life.json）。
+- insert:
+    - id: daily-life
+      name: dsh-daily-life
+      config:
+        # 子文件夹名、索引文件名、开头那句、账本标题也都能在设置页改：
+        #   diaryDir: 日记 / ledgerDir: 账本 / indexFile: 索引.md / intro / title
+        # 账本模式的默认值。运行时改过之后以 state.json 为准。
+        ledgerMode: false
+        # 明日计划的默认开关，运行时可在设置页勾。
+        planMode: false
